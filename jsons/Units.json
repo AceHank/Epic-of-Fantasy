@@ -2564,7 +2564,7 @@
 		"requiredTech": "Agriculture",
 		"obsoleteTech": "Scientific Theory",
 		"uniques": ["Invisibility", 
-					"ActiveShinobi <in [Enemy] tiles> <hidden from users>",
+					"ShinobiActive <in [Enemy] tiles> <hidden from users>",
 					"Never appears as a Barbarian unit"],
 		"promotions": ["Ignore terrain cost", "Shadow Exit", "Phantom Unit", "Kizuna"],
 		"attackSound": "nonmetalhit"
