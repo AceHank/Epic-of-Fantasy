@@ -20,56 +20,56 @@ TileSets/AbsoluteUnits/Units/Aether Cavalier Adept
   index: -1
 TileSets/AbsoluteUnits/Units/Aether Cavalier Adept-1
   rotate: false
-  xy: 624, 1053
+  xy: 624, 847
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Aether Cavalier Adept-2
   rotate: false
-  xy: 624, 980
+  xy: 624, 774
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Aether Cavalier Initiate
   rotate: false
-  xy: 624, 907
+  xy: 624, 701
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Aether Cavalier Initiate-1
   rotate: false
-  xy: 624, 834
+  xy: 624, 628
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Aether Cavalier Initiate-2
   rotate: false
-  xy: 624, 761
+  xy: 624, 555
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Aether Cavalier Saint
   rotate: false
-  xy: 624, 688
+  xy: 624, 482
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Aether Cavalier Saint-1
   rotate: false
-  xy: 624, 615
+  xy: 624, 409
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Aether Cavalier Saint-2
   rotate: false
-  xy: 624, 542
+  xy: 623, 336
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -223,14 +223,14 @@ TileSets/AbsoluteUnits/Units/Archer-Dwarven
   index: -1
 TileSets/AbsoluteUnits/Units/Archer-ForestElven
   rotate: false
-  xy: 624, 469
+  xy: 623, 263
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Composite Bowman-ForestElven
   rotate: false
-  xy: 624, 469
+  xy: 623, 263
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -279,21 +279,21 @@ TileSets/AbsoluteUnits/Units/Basil Jaguar
   index: -1
 TileSets/AbsoluteUnits/Units/Bear Cavalier
   rotate: false
-  xy: 727, 1245
+  xy: 623, 190
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Bear Cavalier-1
   rotate: false
-  xy: 624, 396
+  xy: 623, 117
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Bear Cavalier-2
   rotate: false
-  xy: 623, 323
+  xy: 727, 1245
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -342,7 +342,7 @@ TileSets/AbsoluteUnits/Units/Bloodfiend
   index: -1
 TileSets/AbsoluteUnits/Units/Castor
   rotate: false
-  xy: 623, 250
+  xy: 623, 44
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -356,7 +356,7 @@ TileSets/AbsoluteUnits/Units/Cavalry-Dwarven
   index: -1
 TileSets/AbsoluteUnits/Units/Centaur Warchief
   rotate: false
-  xy: 623, 177
+  xy: 727, 1172
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -412,7 +412,7 @@ TileSets/AbsoluteUnits/Units/Crossbowman-Dwarven
   index: -1
 TileSets/AbsoluteUnits/Units/Crossbowman-ForestElven
   rotate: false
-  xy: 623, 104
+  xy: 713, 1099
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -426,28 +426,28 @@ TileSets/AbsoluteUnits/Units/Cryo Golem
   index: -1
 TileSets/AbsoluteUnits/Units/Custodian
   rotate: false
-  xy: 727, 1172
+  xy: 713, 1026
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Custodian-1
   rotate: false
-  xy: 713, 1099
+  xy: 713, 953
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Custodian-2
   rotate: false
-  xy: 709, 1026
+  xy: 712, 880
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Daedalus
   rotate: false
-  xy: 709, 953
+  xy: 709, 807
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -496,28 +496,28 @@ TileSets/AbsoluteUnits/Units/Dismounted Fahrazan-2
   index: -1
 TileSets/AbsoluteUnits/Units/Dragon Knight
   rotate: false
-  xy: 709, 880
+  xy: 709, 734
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Dreadguard
   rotate: false
-  xy: 709, 807
+  xy: 709, 661
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Dreadguard-1
   rotate: false
-  xy: 709, 734
+  xy: 709, 588
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Dreadguard-2
   rotate: false
-  xy: 709, 661
+  xy: 709, 515
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -531,42 +531,42 @@ TileSets/AbsoluteUnits/Units/Elven Ranger
   index: -1
 TileSets/AbsoluteUnits/Units/Fahrazan
   rotate: false
-  xy: 709, 588
+  xy: 709, 442
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Meo 2
   rotate: false
-  xy: 709, 588
+  xy: 709, 442
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Fahrazan-1
   rotate: false
-  xy: 709, 515
+  xy: 709, 369
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Meo 2-2
   rotate: false
-  xy: 709, 515
+  xy: 709, 369
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Fahrazan-2
   rotate: false
-  xy: 709, 442
+  xy: 708, 296
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Meo 2-1
   rotate: false
-  xy: 709, 442
+  xy: 708, 296
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -685,7 +685,7 @@ TileSets/AbsoluteUnits/Units/Great War Infantry-Dwarven
   index: -1
 TileSets/AbsoluteUnits/Units/Great War Infantry-ForestElven
   rotate: false
-  xy: 709, 369
+  xy: 708, 223
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -699,7 +699,7 @@ TileSets/AbsoluteUnits/Units/Grovetender
   index: -1
 TileSets/AbsoluteUnits/Units/Gryphon
   rotate: false
-  xy: 708, 296
+  xy: 708, 150
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -797,14 +797,14 @@ TileSets/AbsoluteUnits/Units/Infantry-Dwarven
   index: -1
 TileSets/AbsoluteUnits/Units/Infantry-ForestElven
   rotate: false
-  xy: 708, 223
+  xy: 708, 77
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Isagoras
   rotate: false
-  xy: 708, 150
+  xy: 708, 4
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -818,21 +818,21 @@ TileSets/AbsoluteUnits/Units/Jatte
   index: -1
 TileSets/AbsoluteUnits/Units/Juggernaut
   rotate: false
-  xy: 708, 77
+  xy: 798, 1099
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Juggernaut Sword
   rotate: false
-  xy: 623, 31
+  xy: 798, 1026
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Junk Ship
   rotate: false
-  xy: 879, 249
+  xy: 950, 22
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -874,7 +874,7 @@ TileSets/AbsoluteUnits/Units/Lich
   index: -1
 TileSets/AbsoluteUnits/Units/Longship
   rotate: false
-  xy: 878, 49
+  xy: 1022, 142
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -916,7 +916,7 @@ TileSets/AbsoluteUnits/Units/Meo
   index: -1
 TileSets/AbsoluteUnits/Units/Magitek Landship
   rotate: false
-  xy: 708, 4
+  xy: 798, 953
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -928,6 +928,13 @@ TileSets/AbsoluteUnits/Units/Marine-Dwarven
   orig: 96, 96
   offset: 0, 0
   index: -1
+TileSets/AbsoluteUnits/Units/Marine-ForestElven
+  rotate: false
+  xy: 624, 1023
+  size: 81, 95
+  orig: 81, 95
+  offset: 0, 0
+  index: -1
 TileSets/AbsoluteUnits/Units/Mechanite
   rotate: false
   xy: 1032, 1852
@@ -937,7 +944,7 @@ TileSets/AbsoluteUnits/Units/Mechanite
   index: -1
 TileSets/AbsoluteUnits/Units/Medjay Chariot
   rotate: false
-  xy: 798, 1099
+  xy: 797, 880
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -951,7 +958,7 @@ TileSets/AbsoluteUnits/Units/Motaari
   index: -1
 TileSets/AbsoluteUnits/Units/Moving Castle
   rotate: false
-  xy: 883, 1115
+  xy: 905, 1361
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -965,7 +972,7 @@ TileSets/AbsoluteUnits/Units/Musketman-Dwarven
   index: -1
 TileSets/AbsoluteUnits/Units/Musketman-ForestElven
   rotate: false
-  xy: 794, 1026
+  xy: 794, 807
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -979,7 +986,7 @@ TileSets/AbsoluteUnits/Units/Naga
   index: -1
 TileSets/AbsoluteUnits/Units/Nage (Water)
   rotate: false
-  xy: 883, 1051
+  xy: 956, 1297
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -1000,7 +1007,7 @@ TileSets/AbsoluteUnits/Units/Night Elf Archer
   index: -1
 TileSets/AbsoluteUnits/Units/Night Huntress
   rotate: false
-  xy: 794, 953
+  xy: 794, 734
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -1035,7 +1042,7 @@ TileSets/AbsoluteUnits/Units/Orc Brute
   index: -1
 TileSets/AbsoluteUnits/Units/Orichalcum Golem
   rotate: false
-  xy: 794, 880
+  xy: 794, 661
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -1068,6 +1075,13 @@ TileSets/AbsoluteUnits/Units/Paratrooper-Dwarven
   orig: 96, 96
   offset: 0, 0
   index: -1
+TileSets/AbsoluteUnits/Units/Paratrooper-ForestElven
+  rotate: false
+  xy: 624, 920
+  size: 80, 95
+  orig: 80, 95
+  offset: 0, 0
+  index: -1
 TileSets/AbsoluteUnits/Units/Peltast
   rotate: false
   xy: 719, 1763
@@ -1084,28 +1098,28 @@ TileSets/AbsoluteUnits/Units/Pikeman-Dwarven
   index: -1
 TileSets/AbsoluteUnits/Units/Pikeman-Forest Elven
   rotate: false
-  xy: 951, 575
+  xy: 956, 1213
   size: 53, 76
   orig: 53, 76
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Pikeman-ForestElven
   rotate: false
-  xy: 794, 807
+  xy: 794, 588
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Pitlord
   rotate: false
-  xy: 794, 734
+  xy: 794, 515
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Pollux
   rotate: false
-  xy: 794, 661
+  xy: 794, 442
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -1119,7 +1133,7 @@ TileSets/AbsoluteUnits/Units/Possessed Human
   index: -1
 TileSets/AbsoluteUnits/Units/Pride of Tyrian
   rotate: false
-  xy: 955, 1051
+  xy: 1028, 1297
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -1140,7 +1154,7 @@ TileSets/AbsoluteUnits/Units/Rifleman-Dwarven
   index: -1
 TileSets/AbsoluteUnits/Units/Rifleman-ForestElven
   rotate: false
-  xy: 794, 588
+  xy: 794, 369
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -1154,7 +1168,7 @@ TileSets/AbsoluteUnits/Units/Rockspewer
   index: -1
 TileSets/AbsoluteUnits/Units/Sarissa Hippeus
   rotate: false
-  xy: 794, 515
+  xy: 793, 296
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -1294,7 +1308,7 @@ TileSets/AbsoluteUnits/Units/Spearman-Dwarven
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-ForestElven
   rotate: false
-  xy: 794, 442
+  xy: 793, 223
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -1406,7 +1420,7 @@ TileSets/AbsoluteUnits/Units/Swordsman-ForestElven
   index: -1
 TileSets/AbsoluteUnits/Units/Tauren Totemwielder
   rotate: false
-  xy: 794, 369
+  xy: 793, 150
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -1441,7 +1455,7 @@ TileSets/AbsoluteUnits/Units/Troll Headhunter
   index: -1
 TileSets/AbsoluteUnits/Units/Tsukaima
   rotate: false
-  xy: 793, 296
+  xy: 793, 77
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -1504,14 +1518,14 @@ TileSets/AbsoluteUnits/Units/Undead Longswordsman
   index: -1
 TileSets/AbsoluteUnits/Units/Undead Longswordsman-1
   rotate: false
-  xy: 793, 223
+  xy: 793, 4
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Undead Longswordsman-2
   rotate: false
-  xy: 793, 150
+  xy: 1959, 1868
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -1525,14 +1539,14 @@ TileSets/AbsoluteUnits/Units/Undead Mechanized Infantry
   index: -1
 TileSets/AbsoluteUnits/Units/Undead Mechanized Infantry-1
   rotate: false
-  xy: 793, 77
+  xy: 1959, 1795
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Undead Mechanized Infantry-2
   rotate: false
-  xy: 793, 4
+  xy: 1955, 1722
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -1609,28 +1623,28 @@ TileSets/AbsoluteUnits/Units/Undead Warrior
   index: -1
 TileSets/AbsoluteUnits/Units/Unicorn Rider
   rotate: false
-  xy: 1959, 1863
+  xy: 1955, 1644
   size: 77, 70
   orig: 77, 70
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Vanguard
   rotate: false
-  xy: 1959, 1790
+  xy: 1955, 1571
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Wardrummer
   rotate: false
-  xy: 1955, 1717
+  xy: 417, 24
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Wardrummer Ori
   rotate: false
-  xy: 1955, 1644
+  xy: 502, 24
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -1644,7 +1658,7 @@ TileSets/AbsoluteUnits/Units/Warrior-Dwarven
   index: -1
 TileSets/AbsoluteUnits/Units/Warrior-ForestElven
   rotate: false
-  xy: 1955, 1571
+  xy: 1955, 1498
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -1658,7 +1672,7 @@ TileSets/AbsoluteUnits/Units/Wisp
   index: -1
 TileSets/AbsoluteUnits/Units/Wolfrider
   rotate: false
-  xy: 417, 24
+  xy: 1955, 1425
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -1679,7 +1693,7 @@ TileSets/AbsoluteUnits/Units/Wrecker Maceman
   index: -1
 TileSets/AbsoluteUnits/Units/Wyvern Rider
   rotate: false
-  xy: 502, 24
+  xy: 879, 734
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
@@ -1728,42 +1742,42 @@ TileSets/FantasyHex/Tiles/Gaia's Farm
   index: -1
 TileSets/FantasyHex/Tiles/Gaia's Mine
   rotate: false
-  xy: 878, 13
+  xy: 761, 1325
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Gaia's Oil well
   rotate: false
-  xy: 761, 1324
+  xy: 812, 1197
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Gaia's Plantation
   rotate: false
-  xy: 951, 539
+  xy: 1017, 1261
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Manaline
   rotate: false
-  xy: 951, 503
+  xy: 1057, 1261
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Manaline Te
   rotate: false
-  xy: 951, 503
+  xy: 1057, 1261
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Silk+Gaia's Plantation
   rotate: false
-  xy: 951, 467
+  xy: 1017, 1225
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
@@ -1784,42 +1798,42 @@ TileSets/HexaRealm/Tiles/Sphinx
   index: -1
 TileSets/HexaRealm/Edges/Manaline-Manaline-Manaline-Bottom
   rotate: false
-  xy: 950, 121
+  xy: 1022, 14
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Manaline-Manaline-Manaline-BottomLeft
   rotate: false
-  xy: 950, 57
+  xy: 761, 1361
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Manaline-Manaline-Manaline-BottomRight
   rotate: false
-  xy: 833, 1379
+  xy: 1094, 142
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Manaline-Manaline-Manaline-Top
   rotate: false
-  xy: 833, 1315
+  xy: 761, 1432
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Manaline-Manaline-Manaline-TopLeft
   rotate: false
-  xy: 812, 1251
+  xy: 833, 1361
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Manaline-Manaline-Manaline-TopRight
   rotate: false
-  xy: 812, 1187
+  xy: 812, 1297
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -1833,196 +1847,196 @@ TileSets/HexaRealm/Tiles/Bananas+Gaia's Plantation
   index: -1
 TileSets/HexaRealm/Tiles/Citrus+Gaia's Plantation
   rotate: false
-  xy: 1955, 1507
+  xy: 879, 670
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Clockwerk Temple
   rotate: false
-  xy: 761, 1424
+  xy: 879, 598
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Cotton+Gaia's Plantation
   rotate: false
-  xy: 761, 1360
+  xy: 879, 534
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Desert+Hill+Lava
   rotate: false
-  xy: 1955, 1443
+  xy: 879, 470
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Dyes+Gaia's Plantation
   rotate: false
-  xy: 879, 962
+  xy: 879, 406
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Enchanted Forest
   rotate: false
-  xy: 879, 898
+  xy: 879, 342
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Floating City
   rotate: false
-  xy: 879, 826
+  xy: 951, 662
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Frozen Wasteland
   rotate: false
-  xy: 879, 762
+  xy: 879, 278
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Gaia's Farm
   rotate: false
-  xy: 879, 698
+  xy: 878, 214
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Gaia's Mine
   rotate: false
-  xy: 879, 634
+  xy: 878, 150
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Gaia's Mine-Industrial era
   rotate: false
-  xy: 879, 570
+  xy: 878, 86
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Gaia's Oil well
   rotate: false
-  xy: 879, 505
+  xy: 878, 21
   size: 64, 57
   orig: 64, 57
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Oil+Gaia's Oil well
   rotate: false
-  xy: 879, 505
+  xy: 878, 21
   size: 64, 57
   orig: 64, 57
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Gaia's Plantation
   rotate: false
-  xy: 879, 441
+  xy: 950, 214
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Grassland+Hill+Lava
   rotate: false
-  xy: 879, 377
+  xy: 950, 150
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Incense+Gaia's Plantation
   rotate: false
-  xy: 879, 313
+  xy: 950, 86
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Lava
   rotate: false
-  xy: 878, 185
+  xy: 951, 278
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Lodepit
   rotate: false
-  xy: 878, 113
+  xy: 1022, 206
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Manaline
   rotate: false
-  xy: 950, 185
+  xy: 1022, 78
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Manawell
   rotate: false
-  xy: 884, 1251
+  xy: 812, 1233
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Mountain Settlement
   rotate: false
-  xy: 884, 1179
+  xy: 884, 1289
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Plains+Hill+Lava
   rotate: false
-  xy: 955, 1115
+  xy: 977, 1361
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Silk+Gaia's Plantation
   rotate: false
-  xy: 951, 987
+  xy: 1049, 1361
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Snow+Hill+Lava
   rotate: false
-  xy: 951, 923
+  xy: 1100, 1297
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Spices+Gaia's Plantation
   rotate: false
-  xy: 951, 859
+  xy: 1121, 1361
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Sugar+Gaia's Plantation
   rotate: false
-  xy: 951, 787
+  xy: 1172, 1289
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Tundra+Hill+Lava
   rotate: false
-  xy: 951, 723
+  xy: 1193, 1361
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Wine+Gaia's Plantation
   rotate: false
-  xy: 951, 659
+  xy: 1244, 1297
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
