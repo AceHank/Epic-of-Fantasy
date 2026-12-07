@@ -1071,7 +1071,7 @@
 		"maintenance": 0,
 		"requiredTech": "Agriculture",
 		"uniques": ["Destroyed when the city is captured", //"[Land] Units adjacent to this city heal [15] HP per turn when healing"
-					"Comment [Unit adjacent to this city gain 10 damage reduction]", 
+					"Comment [Unit adjacent to this city gain 6 damage reduction]", 
 					],
 		"civilopediaText": [
 			{"text": "A tower for the well-being of the Celestials."},
