@@ -1631,7 +1631,7 @@
 	},	
 	{
 		"name": "Aura of Protection",		
-		"uniques": ["Comment [Passive. This and adjacent units gain 8 damage reduction.]",
+		"uniques": ["Comment [Passive. This and adjacent units gain 5 damage reduction.]",
 					"Aura of Protection Aura <hidden from users>",
 					]
 	},
@@ -1878,7 +1878,7 @@
 			{"text": "[Aspect of Spider]: Attack applies [Slowed] for 2 turns"}
 			{"text": "[Aspect of Bull]: Attack applies [Disoriented] for 1 turn"}
 			{"text": "[Aspect of Eagle]: Gain Flying"}
-			{"text": "[Aspect of Tortoise]: Reduces damage taken by 10"}
+			{"text": "[Aspect of Tortoise]: Reduces damage taken by 6"}
 			{"text": "[[Aspect of Horse]: +1 Movement"}
 			{"text": "[[Aspect of Owl]: +2 Sight, can see over obstacle and can see Invisibility unit"}
 			{"text": "[[Aspect of Seal]: This unit is [Water Creature]"}
