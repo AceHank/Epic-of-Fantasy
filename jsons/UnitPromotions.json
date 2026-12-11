@@ -564,7 +564,7 @@
 	{
 		"name": "Runic Armament",
 		"uniques": ["Comment [Double the combat bonus received from [Great General]]",
-			"[+15]% Strength bonus for [{non-[Great General]} {Runic Armament}] units within [2] tiles <hidden from users>",
+			"[+30]% Strength bonus for [Runic Armament] units within [2] tiles <for [Great General] units> <hidden from users>",
 		]
 	},
 	
