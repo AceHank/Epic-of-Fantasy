@@ -1263,8 +1263,8 @@
 					//Infernal Regeneration
 					"[This Unit] gains the [Infernal Regeneration] status for [1] turn(s) <for [0] movement> <costs [15] [Azaniroth Mana]> <when above [14] [Azaniroth Mana]> <for units without [Infernal Regeneration Cooldown]> <for units without [True Demon Form]> <hidden from users>",
 					"[This Unit] gains the [Infernal Regeneration] status for [1] turn(s) <for [0] movement> <for units without [Infernal Regeneration Cooldown]> <for units with [True Demon Form]> <hidden from users>",
-					"[This Unit] heals [50] HP <upon gaining the [Infernal Regeneration] promotion> <hidden from users>",
-					"[This Unit] gains the [Infernal Regeneration Cooldown] status for [10] turn(s) <upon gaining the [Infernal Regeneration] promotion> <hidden from users>",
+					"[This Unit] heals [50] HP <upon gaining the [Infernal Regeneration] status> <hidden from users>",
+					"[This Unit] gains the [Infernal Regeneration Cooldown] status for [10] turn(s) <upon gaining the [Infernal Regeneration] status> <hidden from users>",
 					
 					//Negative Energy Touch
 					"[This Unit] gains the [Negative Energy Touch] status for [1] turn(s) <for [0] movement> <costs [15] [Azaniroth Mana]> <when above [14] [Azaniroth Mana]> <for units without [Negative Energy Touch Cooldown]> <for units without [True Demon Form]> <hidden from users>",
