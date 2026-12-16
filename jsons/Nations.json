@@ -284,9 +284,6 @@
 					"[+1 Culture] from every [Forest] <with [1] to [6] neighboring [Forest] tiles> <hidden from users>", 
 					"[+1 Faith] from every [Jungle] <with [1] to [6] neighboring [Jungle] tiles> <hidden from users>",
 					
-					"Free [Swordsman] appears",
-					"Free [Longswordsman] appears",
-					
 					"[+5]% [Culture] from every [Ancestor Tree] <when number of [[Ancestor Tree] Buildings] is more than [1]> <hidden from users>",
 					"[+1 Culture] from all [Ancestor Tree] buildings <for every [4] [[Ancestor Tree] Buildings]> <when number of [[Ancestor Tree] Buildings] is more than [3]> <hidden from users>",
 					"[+2 Production] from every [Ancestor Tree] <when number of [[Ancestor Tree] Buildings] is more than [5]> <hidden from users>",
