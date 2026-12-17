@@ -832,7 +832,7 @@ TileSets/AbsoluteUnits/Units/Juggernaut Sword
   index: -1
 TileSets/AbsoluteUnits/Units/Junk Ship
   rotate: false
-  xy: 951, 359
+  xy: 951, 295
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -874,7 +874,7 @@ TileSets/AbsoluteUnits/Units/Lich
   index: -1
 TileSets/AbsoluteUnits/Units/Longship
   rotate: false
-  xy: 950, 159
+  xy: 1022, 231
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -958,7 +958,7 @@ TileSets/AbsoluteUnits/Units/Motaari
   index: -1
 TileSets/AbsoluteUnits/Units/Moving Castle
   rotate: false
-  xy: 833, 1360
+  xy: 812, 1230
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -986,7 +986,7 @@ TileSets/AbsoluteUnits/Units/Naga
   index: -1
 TileSets/AbsoluteUnits/Units/Nage (Water)
   rotate: false
-  xy: 812, 1296
+  xy: 905, 1366
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -1098,7 +1098,7 @@ TileSets/AbsoluteUnits/Units/Pikeman-Dwarven
   index: -1
 TileSets/AbsoluteUnits/Units/Pikeman-Forest Elven
   rotate: false
-  xy: 977, 1412
+  xy: 1023, 468
   size: 53, 76
   orig: 53, 76
   offset: 0, 0
@@ -1133,7 +1133,7 @@ TileSets/AbsoluteUnits/Units/Possessed Human
   index: -1
 TileSets/AbsoluteUnits/Units/Pride of Tyrian
   rotate: false
-  xy: 884, 1296
+  xy: 892, 1238
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -1742,42 +1742,42 @@ TileSets/FantasyHex/Tiles/Gaia's Farm
   index: -1
 TileSets/FantasyHex/Tiles/Gaia's Mine
   rotate: false
-  xy: 761, 1330
+  xy: 950, 123
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Gaia's Oil well
   rotate: false
-  xy: 812, 1196
+  xy: 761, 1330
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Gaia's Plantation
   rotate: false
-  xy: 852, 1196
+  xy: 812, 1194
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Manaline
   rotate: false
-  xy: 956, 1260
+  xy: 1023, 432
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Manaline Te
   rotate: false
-  xy: 956, 1260
+  xy: 1023, 432
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Silk+Gaia's Plantation
   rotate: false
-  xy: 977, 1376
+  xy: 1023, 396
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
@@ -1798,42 +1798,42 @@ TileSets/HexaRealm/Tiles/Sphinx
   index: -1
 TileSets/HexaRealm/Edges/Manaline-Manaline-Manaline-Bottom
   rotate: false
-  xy: 1022, 167
+  xy: 1022, 103
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Manaline-Manaline-Manaline-BottomLeft
   rotate: false
-  xy: 1022, 103
+  xy: 1009, 39
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Manaline-Manaline-Manaline-BottomRight
   rotate: false
-  xy: 1009, 39
+  xy: 1081, 39
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Manaline-Manaline-Manaline-Top
   rotate: false
-  xy: 1081, 39
+  xy: 761, 1366
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Manaline-Manaline-Manaline-TopLeft
   rotate: false
-  xy: 761, 1366
+  xy: 954, 752
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Edges/Manaline-Manaline-Manaline-TopRight
   rotate: false
-  xy: 954, 752
+  xy: 761, 1432
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -1915,163 +1915,170 @@ TileSets/HexaRealm/Tiles/Floating City
   orig: 64, 64
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Tiles/Fortified Farm-Ancient era
+TileSets/HexaRealm/Tiles/Fortified Farm
   rotate: false
   xy: 624, 1136
   size: 90, 85
   orig: 90, 85
   offset: 0, 0
   index: -1
+TileSets/HexaRealm/Tiles/Fortified Farm Resized
+  rotate: false
+  xy: 878, 189
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
 TileSets/HexaRealm/Tiles/Fortified Farm-Medieval era
   rotate: false
-  xy: 878, 188
+  xy: 878, 116
   size: 64, 65
   orig: 64, 65
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Frozen Wasteland
   rotate: false
-  xy: 878, 124
+  xy: 865, 52
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Gaia's Farm
   rotate: false
-  xy: 865, 60
+  xy: 937, 52
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Gaia's Mine
   rotate: false
-  xy: 937, 60
+  xy: 951, 680
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Gaia's Mine-Industrial era
   rotate: false
-  xy: 951, 680
+  xy: 951, 616
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Gaia's Oil well
   rotate: false
-  xy: 951, 615
+  xy: 951, 551
   size: 64, 57
   orig: 64, 57
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Oil+Gaia's Oil well
   rotate: false
-  xy: 951, 615
+  xy: 951, 551
   size: 64, 57
   orig: 64, 57
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Gaia's Plantation
   rotate: false
-  xy: 951, 551
+  xy: 951, 487
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Grassland+Hill+Lava
   rotate: false
-  xy: 951, 487
+  xy: 951, 423
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Incense+Gaia's Plantation
   rotate: false
-  xy: 951, 423
+  xy: 951, 359
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Lava
   rotate: false
-  xy: 951, 295
+  xy: 950, 231
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Lodepit
   rotate: false
-  xy: 950, 223
+  xy: 950, 159
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Manaline
   rotate: false
-  xy: 1022, 231
+  xy: 1022, 167
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Manawell
   rotate: false
-  xy: 761, 1432
+  xy: 833, 1366
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Mountain Settlement
   rotate: false
-  xy: 833, 1424
+  xy: 812, 1294
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Plains+Hill+Lava
   rotate: false
-  xy: 812, 1232
+  xy: 892, 1302
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Silk+Gaia's Plantation
   rotate: false
-  xy: 884, 1232
+  xy: 884, 1174
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Snow+Hill+Lava
   rotate: false
-  xy: 892, 1168
+  xy: 892, 1110
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Spices+Gaia's Plantation
   rotate: false
-  xy: 892, 1104
+  xy: 956, 1174
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Sugar+Gaia's Plantation
   rotate: false
-  xy: 905, 1424
+  xy: 1023, 680
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Tundra+Hill+Lava
   rotate: false
-  xy: 905, 1360
+  xy: 1023, 616
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Wine+Gaia's Plantation
   rotate: false
-  xy: 956, 1296
+  xy: 1023, 552
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
