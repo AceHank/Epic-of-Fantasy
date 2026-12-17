@@ -1847,14 +1847,14 @@ TileSets/HexaRealm/Fortified Farm
   index: -1
 TileSets/HexaRealm/Fortified Farm 3
   rotate: false
-  xy: 879, 334
+  xy: 878, 262
   size: 64, 65
   orig: 64, 65
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Fortified Farm 4
   rotate: false
-  xy: 878, 261
+  xy: 878, 189
   size: 64, 65
   orig: 64, 65
   offset: 0, 0
@@ -1917,16 +1917,16 @@ TileSets/HexaRealm/Tiles/Floating City
   index: -1
 TileSets/HexaRealm/Tiles/Fortified Farm
   rotate: false
+  xy: 879, 335
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Fortified Farm Original
+  rotate: false
   xy: 624, 1136
   size: 90, 85
   orig: 90, 85
-  offset: 0, 0
-  index: -1
-TileSets/HexaRealm/Tiles/Fortified Farm Resized
-  rotate: false
-  xy: 878, 189
-  size: 64, 64
-  orig: 64, 64
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Fortified Farm-Medieval era
