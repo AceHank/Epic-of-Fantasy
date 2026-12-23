@@ -426,12 +426,12 @@
 		]
 	},
 	
-	//Thanatos Imperium
+	//Thanatos Theocracy
 	{
 		"name": "Soul",	
 		"resourceType": "Strategic",
 		"uniques": [
-			"Not shown on world screen <for [non-[Thanatos Imperium]] Civilizations>", "Doesn't generate naturally",
+			"Not shown on world screen <for [non-[Thanatos Theocracy]] Civilizations>", "Doesn't generate naturally",
 			"Stockpiled",
 			"Cannot be traded", 
 			"Excluded from map editor", 
