@@ -1804,7 +1804,7 @@
 		"name": "Pandemy",		
 		"uniques": ["Comment [Attack applies [Infected] for 3 turns in a radius of 1-tile at their turn start. [Infected] unit has -10% Strength and takes 10 damage at turn start.]",
 					
-					"[Target Unit] gains the [Infected Aura] status for [2] turn(s) <hidden from users>",
+					"[Target Unit] gains the [Infected Aura] status for [2] turn(s) <upon entering combat> <when attacking> <hidden from users>",
 		]
 	},
 	{
