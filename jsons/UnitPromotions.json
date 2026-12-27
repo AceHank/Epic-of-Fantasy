@@ -1734,13 +1734,9 @@
 	},
 	{
 		"name": "Explosive Charge",		
-		"uniques": ["Comment [Deals 20 extra damage and damage adjacent enemies at the start of target's turn]",
+		"uniques": ["Comment [Deals 20 extra damage to this and adjacent units]",
 		
-					"[This Unit] takes [20] damage <upon gaining the [Explosive Charge] status> <hidden from users>",
-					"[This Unit] loses the [Explosive Charge] status <upon turn end> <hidden from users>",
-		],
-        "civilopediaText": [
-			{"text": "Explosive Charge doesn't stack, and if 2 or more units attacked the same target, only one would be applied and go on cooldown."}
+					"[Every [All] unit within [1] tiles] takes [20] damage <upon gaining the [Explosive Charge] status> <hidden from users>",
 		],
 	},
 	{
@@ -1804,15 +1800,13 @@
 		"name": "Pandemy",		
 		"uniques": ["Comment [Attack applies [Infected] for 3 turns in a radius of 1-tile at their turn start. [Infected] unit has -10% Strength and takes 10 damage at turn start.]",
 					
-					"[Target Unit] gains the [Infected Aura] status for [2] turn(s) <upon entering combat> <when attacking> <hidden from users>",
+					"[Target Unit] gains the [Infected Aura] status for [1] turn(s) <upon entering combat> <when attacking> <hidden from users>",
 		]
 	},
 	{
 		"name": "Infected Aura",
 		"uniques": ["Not shown on world screen",
-					"[This Unit] gains the [Infected] status for [2] turn(s) <upon gaining the [Infected Aura] status>",
-					"[This Unit] takes [10] damage <upon turn start>",
-					"[This Unit] loses the [Infected Aura] status <upon turn end>",
+					"[Every [All] unit within [1] tiles] gains the [Infected] status for [3] turn(s) <upon gaining the [Infected Aura] status>",
 					
 					],
 	},
@@ -2241,7 +2235,6 @@
 					"Comment [Takes 10 damage at turn start]",
 					
 					"[This Unit] takes [10] damage <upon turn start> <hidden from users>",
-					"[This Unit] takes [10] damage <upon gaining the [Infected] status> <when adjacent to a [Infected Aura] unit> <hidden from users>",
 		]
 	},
 	{
