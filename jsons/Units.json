@@ -2007,10 +2007,10 @@
 		"hurryCostModifier": 50,
 		"uniques": ["Comment [Strength scales with the tech required for Gunpowder and Siege units.\nMay transform between 4 protocols: Aegis, Havoc, Hunter, and Commander with 4 turns of cooldown.\n\nHavoc:]",
 					
-					"Comment [[Explosive Charge]:\nAttack deals 20 extra damage, then damage adjacent enemies for the same amount at the start of target's turn. Cooldown: 10 turns.\n\nLimited to 10 units of [Clockwerk Automata].]",
+					"Comment [[Explosive Charge]:\nAttack deals 20 extra damage to target and units adjacent to it. Cooldown: 10 turns.\n\nLimited to 10 units of [Clockwerk Automata].]",
 					
-					"[Target Unit] gains the [Explosive Charge] status for [2] turn(s) <upon damaging a [non-[Explosive Charge]] unit> <for units without [Explosive Charge Cooldown]> <hidden from users>",
-					"[This Unit] gains the [Explosive Charge Cooldown] status for [10] turn(s) <upon damaging a [non-[Explosive Charge]] unit> <for units without [Explosive Charge Cooldown]> <hidden from users>",
+					"[Target Unit] gains the [Explosive Charge] status for [1] turn(s) <upon entering combat> <when attacking> <for units without [Explosive Charge Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Explosive Charge Cooldown] status for [10] turn(s) <upon entering combat> <when attacking> <for units without [Explosive Charge Cooldown]> <hidden from users>",
 					
 					//Stuffs
 					
@@ -2179,7 +2179,7 @@
 		"rangedStrength": 5,
 		"range": 3,
 		"cost": 999,
-		"uniques": ["Comment [[Pandemy]: Attack applies [Infected] for 3 turns in a radius of 1-tile at their turn start. [Infected] unit has -10% Strength and takes 10 damage at turn start.\n[Blight Spores] are removed at turn end.]",
+		"uniques": ["Comment [[Pandemy]: Attack applies [Infected] for 3 turns to target and units adjacent to it. [Infected] unit has -10% Strength and takes 10 damage at turn start.\n[Blight Spores] are removed at turn end.]",
 					"Self-destructs when attacking",
 					
 					"Limited to [1] per Civilization",
